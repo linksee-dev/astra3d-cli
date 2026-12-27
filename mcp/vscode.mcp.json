@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "astra3d": {
+      "type": "http",
+      "url": "https://astra3d.ai/mcp"
+    }
+  }
+}

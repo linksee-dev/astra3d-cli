@@ -1,0 +1,20 @@
+{
+  "name": "astra3d",
+  "version": "0.1.0",
+  "description": "Turn a picture or a sentence into a 3D model. Saves GLB or STL.",
+  "author": {
+    "name": "Astra 3D",
+    "email": "support@astra3d.ai"
+  },
+  "homepage": "https://astra3d.ai",
+  "repository": "https://github.com/linksee-dev/astra3d-cli",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "image-to-3d",
+    "text-to-3d",
+    "glb",
+    "stl",
+    "3d-printing"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "astra3d",
+  "description": "Astra 3D plugins",
+  "owner": {
+    "name": "Astra 3D",
+    "email": "support@astra3d.ai"
+  },
+  "plugins": [
+    {
+      "name": "astra3d",
+      "source": "./",
+      "description": "Turn a picture or a sentence into a 3D model. Saves GLB or STL."
+    }
+  ]
+}

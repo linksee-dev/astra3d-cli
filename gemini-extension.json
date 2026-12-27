@@ -1,0 +1,11 @@
+{
+  "name": "astra3d",
+  "version": "0.1.0",
+  "description": "Turn a picture or a sentence into a 3D model. Saves GLB or STL.",
+  "mcpServers": {
+    "astra3d": {
+      "url": "https://astra3d.ai/mcp",
+      "type": "http"
+    }
+  }
+}

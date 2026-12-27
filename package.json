@@ -1,0 +1,15 @@
+{
+  "name": "astra3d",
+  "version": "0.1.0",
+  "description": "Turn a picture or a sentence into a 3D model from your terminal. Saves GLB or STL.",
+  "type": "module",
+  "bin": { "astra3d": "bin/astra3d.js" },
+  "files": ["bin", "src", "skills"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["3d", "3d-model", "image-to-3d", "text-to-3d", "glb", "stl", "3d-printing", "cli", "ai"],
+  "homepage": "https://astra3d.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/linksee-dev/astra3d-cli.git" },
+  "bugs": { "email": "support@astra3d.ai" },
+  "license": "MIT"
+}
